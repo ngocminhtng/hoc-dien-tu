@@ -7,4 +7,4 @@
 |---|---|---|
 Tụ | Hình trụ; vạch sọc trên thân đánh dấu cực âm; chân ngắn là âm | Có cực – cắm ngược có thể phồng/nổ tụ; không vượt điện áp ghi trên thân
 Module cảm biến|	Bo nhỏ có hàng chân ghi VCC/GND/OUT (hoặc SDA/SCL)|	Đọc kỹ điện áp VCC (3,3V hay 5V) trước khi cấp nguồn
-LED|	Chân dài là cực dương (anode, +); chân ngắn và mép vỏ bị vát phẳng là cực âm (cathode, −)	|Có cực – cắm ngược sẽ không sáng; luôn mắc nối tiếp điện trở
+LED|	Chân dài là cực dương (anode, +); chân ngắn là cực âm (cathode, −)	|Có cực – cắm ngược sẽ không sáng; luôn mắc nối tiếp điện trở
